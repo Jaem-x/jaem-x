@@ -138,12 +138,10 @@
 </p>
 
 ---
-
 📊 **GitHub Stats**
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Jaem-x&show_icons=true&theme=tokyonight" alt="GitHub stats" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jaem-x&layout=compact&theme=tokyonight" alt="Top Languages" height="180"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=Jaem-x&show_icons=true&theme=tokyonight" alt="GitHub stats" height="180"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Jaem-x&layout=compact&theme=tokyonight" alt="Top Languages" height="180"/>
 </p>
 
 ---
